@@ -1,0 +1,448 @@
+{
+  "familia": "ARA 8xx · Criação & Mídia",
+  "central": {
+    "numero": 829,
+    "nome": "Central Criativa",
+    "porta": 8290,
+    "url": "http://127.0.0.1:8290/"
+  },
+  "total": 29,
+  "agentes": [
+    {
+      "numero": 800,
+      "nome": "Estúdio de Imagens",
+      "funcao": "Edição e composição de imagens no seu computador",
+      "linguagem": "Go",
+      "porta": 8000,
+      "categoria": "Imagem",
+      "palavrasChave": [
+        "foto",
+        "edição",
+        "composição",
+        "png",
+        "jpg"
+      ],
+      "url": "http://127.0.0.1:8000/"
+    },
+    {
+      "numero": 801,
+      "nome": "Estúdio de Vídeo",
+      "funcao": "Montagem e cortes de vídeo locais",
+      "linguagem": "TypeScript",
+      "porta": 8010,
+      "categoria": "Vídeo",
+      "palavrasChave": [
+        "montagem",
+        "corte",
+        "filme",
+        "clipe"
+      ],
+      "url": "http://127.0.0.1:8010/"
+    },
+    {
+      "numero": 802,
+      "nome": "Áudio & Voz",
+      "funcao": "Gravação, limpeza e análise de áudio e voz",
+      "linguagem": "Python",
+      "porta": 8020,
+      "categoria": "Áudio",
+      "palavrasChave": [
+        "som",
+        "microfone",
+        "wav",
+        "voz"
+      ],
+      "url": "http://127.0.0.1:8020/"
+    },
+    {
+      "numero": 803,
+      "nome": "Música Generativa",
+      "funcao": "Composição musical por regras e algoritmos",
+      "linguagem": "Rust",
+      "porta": 8030,
+      "categoria": "Áudio",
+      "palavrasChave": [
+        "música",
+        "composição",
+        "melodia",
+        "midi"
+      ],
+      "url": "http://127.0.0.1:8030/"
+    },
+    {
+      "numero": 804,
+      "nome": "Design de Marcas",
+      "funcao": "Identidade visual, logotipos e paletas de marca",
+      "linguagem": "Go",
+      "porta": 8040,
+      "categoria": "Design",
+      "palavrasChave": [
+        "logo",
+        "branding",
+        "paleta",
+        "identidade"
+      ],
+      "url": "http://127.0.0.1:8040/"
+    },
+    {
+      "numero": 805,
+      "nome": "Pixel Art",
+      "funcao": "Desenho em pixels com grade, paleta e animação quadro a quadro",
+      "linguagem": "TypeScript",
+      "porta": 8050,
+      "categoria": "Imagem",
+      "palavrasChave": [
+        "sprite",
+        "pixel",
+        "retro",
+        "jogo"
+      ],
+      "url": "http://127.0.0.1:8050/"
+    },
+    {
+      "numero": 806,
+      "nome": "Animação",
+      "funcao": "Animação 2D quadro a quadro e linha do tempo",
+      "linguagem": "Python",
+      "porta": 8060,
+      "categoria": "Vídeo",
+      "palavrasChave": [
+        "quadros",
+        "movimento",
+        "desenho animado",
+        "gif"
+      ],
+      "url": "http://127.0.0.1:8060/"
+    },
+    {
+      "numero": 807,
+      "nome": "Roteiros",
+      "funcao": "Escrita de roteiros de cinema, série e curta",
+      "linguagem": "Rust",
+      "porta": 8070,
+      "categoria": "Narrativa",
+      "palavrasChave": [
+        "cinema",
+        "cena",
+        "diálogo",
+        "história"
+      ],
+      "url": "http://127.0.0.1:8070/"
+    },
+    {
+      "numero": 808,
+      "nome": "Podcasts",
+      "funcao": "Produção, pauta e edição de episódios de podcast",
+      "linguagem": "Go",
+      "porta": 8080,
+      "categoria": "Áudio",
+      "palavrasChave": [
+        "episódio",
+        "pauta",
+        "entrevista",
+        "áudio"
+      ],
+      "url": "http://127.0.0.1:8080/"
+    },
+    {
+      "numero": 809,
+      "nome": "Fotografia",
+      "funcao": "Organização, revelação e análise de fotografias",
+      "linguagem": "TypeScript",
+      "porta": 8090,
+      "categoria": "Imagem",
+      "palavrasChave": [
+        "foto",
+        "câmera",
+        "revelação",
+        "exif"
+      ],
+      "url": "http://127.0.0.1:8090/"
+    },
+    {
+      "numero": 810,
+      "nome": "Edição de Vídeo",
+      "funcao": "Cortes, legendas e exportação de vídeo",
+      "linguagem": "Python",
+      "porta": 8100,
+      "categoria": "Vídeo",
+      "palavrasChave": [
+        "corte",
+        "legenda",
+        "exportação",
+        "montagem"
+      ],
+      "url": "http://127.0.0.1:8100/"
+    },
+    {
+      "numero": 811,
+      "nome": "Modelagem 3D",
+      "funcao": "Modelos tridimensionais, malhas e renderização local",
+      "linguagem": "Rust",
+      "porta": 8110,
+      "categoria": "Design",
+      "palavrasChave": [
+        "3d",
+        "malha",
+        "render",
+        "objeto"
+      ],
+      "url": "http://127.0.0.1:8110/"
+    },
+    {
+      "numero": 812,
+      "nome": "Game Design",
+      "funcao": "Desenho de jogos: regras, níveis e balanceamento",
+      "linguagem": "Go",
+      "porta": 8120,
+      "categoria": "Interativo",
+      "palavrasChave": [
+        "jogo",
+        "nível",
+        "regras",
+        "protótipo"
+      ],
+      "url": "http://127.0.0.1:8120/"
+    },
+    {
+      "numero": 813,
+      "nome": "Quadrinhos",
+      "funcao": "Histórias em quadrinhos: quadros, balões e páginas",
+      "linguagem": "TypeScript",
+      "porta": 8130,
+      "categoria": "Narrativa",
+      "palavrasChave": [
+        "hq",
+        "balão",
+        "página",
+        "desenho"
+      ],
+      "url": "http://127.0.0.1:8130/"
+    },
+    {
+      "numero": 814,
+      "nome": "Tipografia Criativa",
+      "funcao": "Letras, fontes e composição tipográfica",
+      "linguagem": "Python",
+      "porta": 8140,
+      "categoria": "Design",
+      "palavrasChave": [
+        "fonte",
+        "letra",
+        "texto",
+        "cartaz"
+      ],
+      "url": "http://127.0.0.1:8140/"
+    },
+    {
+      "numero": 815,
+      "nome": "Apresentações",
+      "funcao": "Slides e apresentações com narrativa visual",
+      "linguagem": "Rust",
+      "porta": 8150,
+      "categoria": "Design",
+      "palavrasChave": [
+        "slide",
+        "palestra",
+        "deck",
+        "palco"
+      ],
+      "url": "http://127.0.0.1:8150/"
+    },
+    {
+      "numero": 816,
+      "nome": "Social Criativo",
+      "funcao": "Peças e campanhas para redes sociais",
+      "linguagem": "Go",
+      "porta": 8160,
+      "categoria": "Design",
+      "palavrasChave": [
+        "rede social",
+        "post",
+        "campanha",
+        "banner"
+      ],
+      "url": "http://127.0.0.1:8160/"
+    },
+    {
+      "numero": 817,
+      "nome": "Avatares",
+      "funcao": "Criação de avatares e personagens ilustrados",
+      "linguagem": "TypeScript",
+      "porta": 8170,
+      "categoria": "Imagem",
+      "palavrasChave": [
+        "personagem",
+        "perfil",
+        "ilustração",
+        "retrato"
+      ],
+      "url": "http://127.0.0.1:8170/"
+    },
+    {
+      "numero": 818,
+      "nome": "Mundos Virtuais",
+      "funcao": "Cenários e mundos interativos exploráveis",
+      "linguagem": "Python",
+      "porta": 8180,
+      "categoria": "Interativo",
+      "palavrasChave": [
+        "mundo",
+        "cenário",
+        "mapa",
+        "exploração"
+      ],
+      "url": "http://127.0.0.1:8180/"
+    },
+    {
+      "numero": 819,
+      "nome": "Moda",
+      "funcao": "Estilo, coleções e desenho de moda",
+      "linguagem": "Rust",
+      "porta": 8190,
+      "categoria": "Design",
+      "palavrasChave": [
+        "roupa",
+        "coleção",
+        "estilo",
+        "tecido"
+      ],
+      "url": "http://127.0.0.1:8190/"
+    },
+    {
+      "numero": 820,
+      "nome": "Arquitetura Conceitual",
+      "funcao": "Conceitos de espaços, plantas e maquetes",
+      "linguagem": "Go",
+      "porta": 8200,
+      "categoria": "Design",
+      "palavrasChave": [
+        "planta",
+        "espaço",
+        "maquete",
+        "prédio"
+      ],
+      "url": "http://127.0.0.1:8200/"
+    },
+    {
+      "numero": 821,
+      "nome": "Storyboards",
+      "funcao": "Quadros de cena para planejar vídeo e animação",
+      "linguagem": "TypeScript",
+      "porta": 8210,
+      "categoria": "Vídeo",
+      "palavrasChave": [
+        "cena",
+        "quadro",
+        "planejamento",
+        "cinema"
+      ],
+      "url": "http://127.0.0.1:8210/"
+    },
+    {
+      "numero": 822,
+      "nome": "Dublagem",
+      "funcao": "Dublagem, sincronia labial e faixas de voz",
+      "linguagem": "Python",
+      "porta": 8220,
+      "categoria": "Áudio",
+      "palavrasChave": [
+        "voz",
+        "sincronia",
+        "dublador",
+        "faixa"
+      ],
+      "url": "http://127.0.0.1:8220/"
+    },
+    {
+      "numero": 823,
+      "nome": "Trilha Sonora",
+      "funcao": "Trilhas e paisagens sonoras para cenas",
+      "linguagem": "Rust",
+      "porta": 8230,
+      "categoria": "Áudio",
+      "palavrasChave": [
+        "trilha",
+        "som",
+        "cena",
+        "clima"
+      ],
+      "url": "http://127.0.0.1:8230/"
+    },
+    {
+      "numero": 824,
+      "nome": "Humor & Memes",
+      "funcao": "Piadas, memes e humor visual",
+      "linguagem": "Go",
+      "porta": 8240,
+      "categoria": "Narrativa",
+      "palavrasChave": [
+        "meme",
+        "piada",
+        "humor",
+        "imagem"
+      ],
+      "url": "http://127.0.0.1:8240/"
+    },
+    {
+      "numero": 825,
+      "nome": "Poesia",
+      "funcao": "Escrita de poemas, métrica e rima",
+      "linguagem": "TypeScript",
+      "porta": 8250,
+      "categoria": "Narrativa",
+      "palavrasChave": [
+        "poema",
+        "verso",
+        "rima",
+        "métrica"
+      ],
+      "url": "http://127.0.0.1:8250/"
+    },
+    {
+      "numero": 826,
+      "nome": "Teatro",
+      "funcao": "Peças, marcação de cena e produção teatral",
+      "linguagem": "Python",
+      "porta": 8260,
+      "categoria": "Palco",
+      "palavrasChave": [
+        "peça",
+        "palco",
+        "ator",
+        "cena"
+      ],
+      "url": "http://127.0.0.1:8260/"
+    },
+    {
+      "numero": 827,
+      "nome": "Coreografia",
+      "funcao": "Dança e coreografia: passos, ritmos e formações",
+      "linguagem": "Rust",
+      "porta": 8270,
+      "categoria": "Palco",
+      "palavrasChave": [
+        "dança",
+        "passo",
+        "ritmo",
+        "palco"
+      ],
+      "url": "http://127.0.0.1:8270/"
+    },
+    {
+      "numero": 828,
+      "nome": "Arte Generativa",
+      "funcao": "Arte por algoritmos, padrões e acaso controlado",
+      "linguagem": "Go",
+      "porta": 8280,
+      "categoria": "Imagem",
+      "palavrasChave": [
+        "generativo",
+        "algoritmo",
+        "padrão",
+        "svg"
+      ],
+      "url": "http://127.0.0.1:8280/"
+    }
+  ]
+}
